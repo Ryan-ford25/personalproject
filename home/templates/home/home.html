@@ -28,15 +28,15 @@
 
         <!--Game Grid-->
         <div id="grid">
-            <div data-listener="false"class="sq1 grid_square" id="square1"></div>
-            <div data-listener="false"class="sq2 grid_square" id="square2"></div>
-            <div data-listener="false"class="sq3 grid_square" id="square3"></div>
-            <div data-listener="false"class="sq4 grid_square" id="square4"></div>
-            <div data-listener="false"class="sq5 grid_square" id="square5"></div>
-            <div data-listener="false"class="sq6 grid_square" id="square6"></div>
-            <div data-listener="false"class="sq7 grid_square" id="square7"></div>
-            <div data-listener="false"class="sq8 grid_square" id="square8"></div>
-            <div data-listener="false"class="sq9 grid_square" id="square9"></div>
+            <div data-listener="false" class="sq1 grid_square" id="button1"></div>
+            <div data-listener="false" class="sq2 grid_square" id="button2"></div>
+            <div data-listener="false" class="sq3 grid_square" id="button3"></div>
+            <div data-listener="false" class="sq4 grid_square" id="button4"></div>
+            <div data-listener="false" class="sq5 grid_square" id="button5"></div>
+            <div data-listener="false" class="sq6 grid_square" id="button6"></div>
+            <div data-listener="false" class="sq7 grid_square" id="button7"></div>
+            <div data-listener="false" class="sq8 grid_square" id="button8"></div>
+            <div data-listener="false" class="sq9 grid_square" id="button9"></div>
         </div>
 
         <!--Computer's Turn Indicator-->
@@ -53,8 +53,8 @@
 
         <!--Counts-->
         <div id="counts" class="screen view_area">
-            <div class="level_count" id="level">Level: 1</div>
-            <div class="lives_count" id="lives">Lives: 3</div>
+            <div class="score_count" id="score_count">Score: 0</div>
+            <div class="lives_count" id="lives_count">Lives: 3</div>
             <div class="highest_score" id="highest_score">Highest Score: 0</div>
         </div>
 
@@ -67,7 +67,7 @@
             The Rules for this game are simple.
         </p>
 
-        <ol>
+        <ul>
             <li>The Computer will light up a sequence of squares.</li>
             <li>Click on the same sqaures that were lit.</li>
             <li>Nail the pattern and level up - Each level adds a square to remember.</li>
@@ -76,7 +76,7 @@
             <li> At the end of the game you can enter your name for the leaderboard or leave it blank and be anonymous .</p>
             <li> Will you make the top 10?</li>
             <li>Good Luck player. The grid awaits!</p>
-        </ol>
+        </ul>
 
         <div class="screen">
             <button aria-label="start" class="button btn btn-info" id="start2" onclick="startGame()">Play</button>
@@ -101,7 +101,7 @@
             </tbody>
         </table>
         <div class="screen">
-            <button aria-label="start" class="screen button btn btn-info" id="start3" onclick="startgame()">Start</button>
+            <button aria-label="start" class="screen button btn btn-info" id="start3" onclick="startGame()">Start</button>
             <button aria-label="rules" class="screen button btn btn-info" id="rules2" onclick="openRules()">Rules</button>
         </div>
     </div>
@@ -120,7 +120,7 @@
                 <label for="name">Enter your name for the leaderboard:</label>
                 <input type="text" id="name" name="name" maxlength="50">
             </div>
-            <button onclick="leaderboard()" type="submit" class="btn btn-info">Submit Score</button>
+            <button onclick="leaderBoard()" type="submit" class="btn btn-info">Submit Score</button>
         </form>
      </div>
 {% endblock %}

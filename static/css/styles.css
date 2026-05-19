@@ -48,7 +48,10 @@ li{
 }
 
 .lit{
-    opacity: 0.4;
+    opacity: 1;
+    transform: scale(1.05);
+    box-shadow: 0 0 20px #fff;
+    filter: brightness(180%);
 }
 
 
@@ -69,6 +72,9 @@ li{
     max-width: 125px;
     border: 1px solid black;
     border-radius: 20px;
+
+    opacity: 0,4;
+    transition: all 0.2s ease;
 }
 
 #grid{
@@ -123,3 +129,21 @@ li{
 
 
 /**Media Queries**/
+
+/**Uses this CSS code on screens 468px or less(Mobile phones)**/
+@media only screen and (max-width: 468px) {
+    body {
+        font-size : 100%;
+    }
+
+    .grid_square{
+        width: 28vw;
+        height: 28vw;
+    }
+    
+    .screen{
+        flex-direction: column;
+        align-items: center;
+        gap: 5px;
+    }
+}
