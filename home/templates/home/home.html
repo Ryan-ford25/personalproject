@@ -4,24 +4,37 @@
 {% block title %}Home{% endblock %}
 
 {% block content %}
-    <p class="lead">
-        Welcome to Echoes Of Light the memory game that will test your memory and challenge your mind. In this game you will be presented with a grid of squares that will light up in a specific sequence. Your task is to remember the sequence and repeat it by clicking on the squares in the correct order. As you progress through the levels, the sequences will become longer and more complex, making it increasingly difficult to remember. Can you keep up with the echoes of light and become a memory master? Play now and find out!
-    </p>
-    <hr>
     <div class="hidden">
         <h2>How to Play</h2>
         <p>
             To play Echoes of Light, follow these steps:
         </p>
         <ol>
-            <li>Click on the "Play" button to start a new game.</li>
-            <li>Watch the sequence of squares that light up.</li>
-            <li>Click on the squares in the same order as they lit up.</li>
-            <li>As you progress, the sequences will become longer and more complex.</li>
+            <li>The Rules of this game are simple.</li>
+            <li>The Computer will light up a sequence of squares.</li>
+            <li>Click on the same sqaures that were lit.</li>
+            <li>Nail the pattern and level up - Each level adds a square to remember.</li>
+            <li>You get 3 Lives. Mess up and you lose a life.</li>
+            <li>If your lives reach 0, it's Game Over!</li>
+            <li> At the end of the game you can enter your name for the leaderboard or leave it blank and be anonymous .</li>
+            <li> Will you make the top 10?</li>
+            <li>Good Luck player. The grid awaits!</li>
         </ol>
     </div>
+    <div class="hidden">
+        <h2>Leaderboard</h2>
+        <p>
+            Here are the top scores:
+        </p>
+        <ul>
+            <li>Player 1: 1000 points</li>
+            <li>Player 2: 800 points</li>
+            <li>Player 3: 600 points</li>
+        </ul>
+    </div>
     <div>
-        <button>Rules</button>
         <button>Play</button>
+        <button>Rules</button>
+        <button>Leaderboard</button>
     </div>
 {% endblock %}

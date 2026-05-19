@@ -1,6 +1,28 @@
 body{
-    font-family: Arial, sans-serif;
-    background-color: #f0f0f0;
-    margin: 0;
+    background-color: #001433;
+    color: #E7C358;
+    padding: 5px;
+    max-width: 100%;
+    font-size: 120%;
+    font-family: 'Orbitron', sans-serif;
+}
+
+header{
+    display: flex;
+    justify-content: center;
+    max-height: 300px;
+    max-width: 300px;
+    margin: auto;
+    text-align: center;
+}
+
+ul{
+    list-style-type: none;
     padding: 0;
+    margin-top: 10px;
+}
+
+li{
+    margin-top: 25px;
+    margin-bottom: 25px;
 }
