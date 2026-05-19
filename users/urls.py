@@ -1,0 +1,11 @@
+from django.urls import path
+from users import views
+
+urlpatterns = [
+    path('', views.LoginView, name='login'),
+    path('register/', views.RegisterView, name='register'),
+    path('logout/', views.LogoutView, name='logout'),
+    path('profile/', views.ProfileView, name='profile'),
+    path('profile/edit/', views.EditProfileView, name='edit_profile'),
+    path('profile/change-password/', views.ChangePasswordView, name='change_password'),
+]

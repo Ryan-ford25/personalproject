@@ -1,5 +1,5 @@
 from django.shortcuts import render
 
 # Create your views here.
-class HomeView(TemplateView):
-    template_name = 'home/home.html'
+def HomeView(request):
+    return render(request, 'home/home.html')

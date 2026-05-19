@@ -1,3 +1,8 @@
+from django.urls import include, path
+
+from . import views
+
 urlpatterns = [
-    path('', HomeView.as_view(), name='home'),
+    path('', views.HomeView, name='home'),
+    path('users/', include('users.urls')),
 ]
