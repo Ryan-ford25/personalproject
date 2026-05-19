@@ -26,3 +26,100 @@ li{
     margin-top: 25px;
     margin-bottom: 25px;
 }
+
+.view_area{
+    margin: auto;
+    width: 100%;
+    height: auto;
+    padding: 10px;
+    text-align: center;
+}
+
+.screen{
+    display: flex;
+    flex-direction: row;
+    margin: 5px;
+    justify-content: center;
+    gap: 10px;
+}
+
+.hidden{
+    display: none;
+}
+
+.lit{
+    opacity: 0.4;
+}
+
+
+/**Logo**/
+#logo{
+    justify-self: center;
+    max-height: 300px;
+    max-width: 300px;
+}
+
+
+/**Game Screen**/
+
+.grid_square{
+    width: 33vw;
+    height: 33vw;
+    max-height: 125px;
+    max-width: 125px;
+    border: 1px solid black;
+    border-radius: 20px;
+}
+
+#grid{
+    display: grid;
+    grid-template-columns: repeat(3, auto);
+    justify-content: center;
+}
+
+.sq1{
+    background-color: #1cc7f9;
+}
+.sq2{
+    background-color: #eea83f;
+}
+.sq3{
+    background-color: #b2bccf;
+}
+.sq4{
+    background-color: #90288d;
+}
+.sq5{
+    background-color: #40894d;
+}
+.sq6{
+    background-color: #ea3951;
+}
+.sq7{
+    background-color: #f46e33;
+}
+.sq8{
+    background-color: #92344d;
+}
+.sq9{
+    background-color: #2a1142;
+}
+
+#thumbup, #thumbdown{
+    margin-top: 10px;
+}
+
+/*Leaderboard screen*/
+.view_area2{
+    margin: auto;
+    height: auto;
+    padding: 10px;
+    text-align: center;
+    max-width: 450px;
+    ;
+}
+
+/*End Screen*/
+
+
+/**Media Queries**/

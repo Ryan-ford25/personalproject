@@ -4,37 +4,123 @@
 {% block title %}Home{% endblock %}
 
 {% block content %}
-    <div class="hidden">
+    <!--Main Screen-->
+    <div id="welcome_screen" class="view_area">
+        <ul>
+            <li> Welcome to Echoes Of Light - A Memory Game that will challenge your mind and illuminate your senses!</li>
+            <li> How High will you Score? </li>
+            <li> Click the "Play" button below to jump into the game! or "Rules" for more information.</li>
+        </ul>
+        <div class="screen">
+            <button aria-label="start" class="screen button btn btn-info" id="start" onclick="startGame()">Play</button>
+            <button aria-label="rules" class="screen button btn btn-info" id="rules" onclick="openRules()">Rules</button>
+            <button aria-label="leaderboard" class="screen button btn btn-info" id="leaderboard" onclick="openLeaderboard()">Leaderboard</button>
+        </div>
+    </div>
+
+
+    <!--Game Screen-->
+    <div id="game_screen" class="hidden view_area">
+        <!--Incorrect Move Messages-->
+        <div id="incorrect_move" class="hidden view_area2">
+            <p><strong>Incorrect move! Try again.</strong></p>
+        </div>
+
+        <!--Game Grid-->
+        <div id="grid">
+            <div data-listener="false"class="sq1 grid_square" id="square1"></div>
+            <div data-listener="false"class="sq2 grid_square" id="square2"></div>
+            <div data-listener="false"class="sq3 grid_square" id="square3"></div>
+            <div data-listener="false"class="sq4 grid_square" id="square4"></div>
+            <div data-listener="false"class="sq5 grid_square" id="square5"></div>
+            <div data-listener="false"class="sq6 grid_square" id="square6"></div>
+            <div data-listener="false"class="sq7 grid_square" id="square7"></div>
+            <div data-listener="false"class="sq8 grid_square" id="square8"></div>
+            <div data-listener="false"class="sq9 grid_square" id="square9"></div>
+        </div>
+
+        <!--Computer's Turn Indicator-->
+        <div id="computer_turn" class="">
+            <i class="fa-solid fa-thumbs-down fa-xl"></i>
+            <p>Computer's Turn</p>
+        </div>
+
+        <!--Player's Turn Indicator-->
+        <div id="player_turn" class="hidden">
+            <i class="fa-solid fa-thumbs-up fa-xl"></i>
+            <p>Your Turn</p>
+        </div>
+
+        <!--Counts-->
+        <div id="counts" class="screen view_area">
+            <div class="level_count" id="level">Level: 1</div>
+            <div class="lives_count" id="lives">Lives: 3</div>
+            <div class="highest_score" id="highest_score">Highest Score: 0</div>
+        </div>
+
+    </div>
+
+    <!-- Rules Screen-->
+    <div id="rules_screen" class="hidden view_area">
         <h2>How to Play</h2>
         <p>
-            To play Echoes of Light, follow these steps:
+            The Rules for this game are simple.
         </p>
+
         <ol>
-            <li>The Rules of this game are simple.</li>
             <li>The Computer will light up a sequence of squares.</li>
             <li>Click on the same sqaures that were lit.</li>
             <li>Nail the pattern and level up - Each level adds a square to remember.</li>
             <li>You get 3 Lives. Mess up and you lose a life.</li>
             <li>If your lives reach 0, it's Game Over!</li>
-            <li> At the end of the game you can enter your name for the leaderboard or leave it blank and be anonymous .</li>
+            <li> At the end of the game you can enter your name for the leaderboard or leave it blank and be anonymous .</p>
             <li> Will you make the top 10?</li>
-            <li>Good Luck player. The grid awaits!</li>
+            <li>Good Luck player. The grid awaits!</p>
         </ol>
+
+        <div class="screen">
+            <button aria-label="start" class="button btn btn-info" id="start2" onclick="startGame()">Play</button>
+            <button aria-label="leaderboard" class="button btn btn-info" id="leaderboard2" onclick="openLeaderboard()">Leaderboard</button>
+        </div>
     </div>
-    <div class="hidden">
+    
+    <!-- Leaderboard Screen-->
+    <div id="leaderboard_screen" class="hidden view_area">
         <h2>Leaderboard</h2>
-        <p>
-            Here are the top scores:
-        </p>
-        <ul>
-            <li>Player 1: 1000 points</li>
-            <li>Player 2: 800 points</li>
-            <li>Player 3: 600 points</li>
-        </ul>
+        <p>Top 10 Players</p>
+        <table id="ranking" class="table view_area2">
+            <thead class="view_area">
+                <tr>
+                    <th scope="col">Rank</th>
+                    <th scope="col">Name</th>
+                    <th scope="col">Level Reached</th>
+                </tr>
+            </thead>
+            <tbody class="view_area">
+                <!--Data to be added using JavaScript-->
+            </tbody>
+        </table>
+        <div class="screen">
+            <button aria-label="start" class="screen button btn btn-info" id="start3" onclick="startgame()">Start</button>
+            <button aria-label="rules" class="screen button btn btn-info" id="rules2" onclick="openRules()">Rules</button>
+        </div>
     </div>
-    <div>
-        <button>Play</button>
-        <button>Rules</button>
-        <button>Leaderboard</button>
+
+    <!-- New High Score Message -->
+    <div id="new_high_score" class="hidden view_area">
+        <p><strong>Congratulations! You've achieved a new high score!</strong></p>
     </div>
+
+    <!-- Game Over Screen -->
+     <div id="end_screen" class="hidden view_area">
+        <h1><strong>You ran out of Lives!</strong></h1>
+        <p id="end_score">Congrats you made it to Level: 0</p>
+        <form class="view_area2">
+            <div class="mb-3">
+                <label for="name">Enter your name for the leaderboard:</label>
+                <input type="text" id="name" name="name" maxlength="50">
+            </div>
+            <button onclick="leaderboard()" type="submit" class="btn btn-info">Submit Score</button>
+        </form>
+     </div>
 {% endblock %}
